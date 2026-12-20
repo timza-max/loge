@@ -1,0 +1,25 @@
+body{
+  font-family: sans-serif;
+  margin: 0;
+  
+}
+
+
+header{
+    display:flex ;
+    align-items: center;
+    justify-content: space-between;
+    color: #d0d61a;
+background-color: black;
+}
+.hero-block {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+     color: #d0d61a;
+    justify-content: center;
+    min-height: 90vh;
+background-image: url("images.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
